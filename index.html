@@ -46,9 +46,68 @@
   </div>
 </nav>
     </header>
-    <main>
-      <h1>Hola Comisión</h1>
-
+    <main class="container">
+      <h1 class="text-center py-5">Hola Comisión</h1>
+      <div class="accordion accordion-flush" id="accordionFlushExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+        ¿Qué es HTML?
+      </button>
+    </h2>
+    <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">HTML es el lenguaje que utilizamos para crear la estructura de una pagina web. </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+        ¿Qué es CSS?
+      </button>
+    </h2>
+    <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">CSS nos permite personalizar los colores,tamaños y estilos de una pagina web.</div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+        ¿Qué es Bootstrap?
+      </button>
+    </h2>
+    <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">Bootstrap es un framework que facilita la creación de página web responsive</div>
+    </div>
+  </div>
+  </div>
+  <section class="row g-4 my-4 justify-content-center">
+<div class="card m-2" style="width: 18rem;">
+  <img src="./assets/img/html5.png" class="card-img-top" alt="...">
+  <div class="card-body d-flex flex-column">
+    <h5 class="card-title">HTML</h5>
+    <p class="card-text">Lenguaje que permite crearla estructura de una pagina web.</p>
+    <a href="#" class="btn btn-danger mt-auto">Ver más</a>
+  </div>
+</div>
+</div>
+<div class="card m-2" style="width: 18rem;">
+  <img src="./assets/img/css.png" class="card-img-top" alt="...">
+  <div class="card-body d-flex flex-column">
+    <h5 class="card-title">CSS</h5>
+    <p class="card-text">Lenguaje que permite diseñar y dar estilo a una página web.</p>
+    <a href="#" class="btn btn-danger mt-auto">Ver más</a>
+  </div>
+</div>
+</div>
+<div class="card m-2" style="width: 18rem;">
+  <img src="./assets/img/bootstraplogo.png" class="card-img-top" alt="...">
+  <div class="card-body d-flex flex-column">
+    <h5 class="card-title">Bootstrap</h5>
+    <p class="card-text">Framework que facilita la creación de páginas web responsivas.</p>
+    <a href="#" class="btn btn-danger mt-auto">Ver más</a>
+  </div>
+</div>
+</section>
     </main>
     <footer class="py-5 text-center bg-secondary text-warning-emphasis fs-2">
         <p>&copy; Todos los derechos reservados 2026</p>
